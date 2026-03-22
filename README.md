@@ -181,6 +181,4 @@ Tento projekt je licencovaný pod [MIT licenciou](LICENSE).
 
 **IXDE** – Profesionálna správa IT systémov a počítačovej siete
 
----
 
-*Vyrobené s ❤️ pre jednoduchý digitálny signage.*
